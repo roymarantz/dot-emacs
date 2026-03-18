@@ -64,7 +64,11 @@
              '(font . "DejaVu Sans Mono-16"))
   
 
-(defalias 'yes-or-no-p 'y-or-n-p)	; yes/no is too long to type
+(if (boundp 'use-short-answers)		; yes/no is too long to type
+    (setopt use-short-answers t)
+  (fset 'yes-or-no-p 'y-or-n-p))
+(setopt use-dialog-box nil)		; for y/n questions
+
 (setq backup-inhibited nil)		; I want backups
 
 ;; Preserve hard links to the file you’re editing
