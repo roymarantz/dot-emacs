@@ -91,6 +91,12 @@
 ;;show columns in mode line
 (setq column-number-mode t)
 
+(setq desktop-path '("."))	 ; only in the dir where emacs started
+(setq desktop-dirname ".")	 ; save in same place
+; (setq desktop-base-file-name ".emacs.desktop")
+(setq desktop-save 'ask-if-new)
+(desktop-save-mode 1)		 ; turn on desktop-save-mode
+
 ;;; these are probably not needed
 ;(add-to-list 'exec-path "/usr/local/bin")
 ;(setq ispell-program-name "aspell")
