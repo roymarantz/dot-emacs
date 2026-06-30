@@ -17,6 +17,7 @@
     (sh-mode . eglot-ensure)
     (bash-ts-mode . eglot-ensure)
     ;;(terraform-mode. eglot-ensure)
+    (gleam-ts-mode . eglot-ensure)
     )
    :config
    (add-to-list 'eglot-server-programs
