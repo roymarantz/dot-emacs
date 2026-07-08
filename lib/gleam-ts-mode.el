@@ -2,6 +2,9 @@
   :straight t
   :mode (rx ".gleam" eos)
   :after (:all tree-sitter tree-sitter-langs eglot)
+  :bind (("s-n" . flymake-goto-next-error)
+	 ("s-p" . flymake-goto-previous-error))
+  :hook flymake-mode
   :config
   (add-to-list 'eglot-server-programs
                '(gleam-ts-mode . ("gleam" "lsp")))
