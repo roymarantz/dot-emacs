@@ -4,6 +4,12 @@
 	     :type git
 	     :host github
 	     :repo "haskell/haskell-mode")
+  :mode "\\.l?hs\\'"
+  :interpreter "runghc"
+  :hook
+  (haskell-mode . turn-on-haskell-doc-mode)
+  (haskell-mode . turn-on-haskell-indentation)
+  (haskell-mode . eglot-ensure)
   :custom
   (haskell-tags-on-save t)
   :bind (:map haskell-mode-map

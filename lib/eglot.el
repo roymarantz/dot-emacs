@@ -7,7 +7,7 @@
    (
     ;; (gdscript-mode . eglot-ensure)
     ;; (go-mode . eglot-ensure)
-    ;;(haskell-mode . eglot-ensure)   doesn't work well w/o project(cabal/stack)
+    ;;(haskell-mode . eglot-ensure) see haskell.el
     ;; (web-mode . eglot-ensure)
     ;; (c-mode . eglot-ensure)
     ;; (c++-mode . eglot-ensure)
@@ -17,7 +17,7 @@
     (sh-mode . eglot-ensure)
     (bash-ts-mode . eglot-ensure)
     ;;(terraform-mode. eglot-ensure)
-    (gleam-ts-mode . eglot-ensure)
+    ;;(gleam-ts-mode . eglot-ensure)
     )
    :config
    (add-to-list 'eglot-server-programs
