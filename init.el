@@ -96,6 +96,8 @@
 ; (setq desktop-base-file-name ".emacs.desktop")
 (setq desktop-save 'ask-if-new)
 (desktop-save-mode 1)		 ; turn on desktop-save-mode
+(add-to-list 'desktop-modes-not-to-save 'dired-mode)
+(add-to-list 'desktop-modes-not-to-save 'info-lookup-mode)
 
 ;;; these are probably not needed
 ;(add-to-list 'exec-path "/usr/local/bin")
