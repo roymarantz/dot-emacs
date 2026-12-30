@@ -1,5 +1,6 @@
 
 (use-package hyperbole :straight t
+  :bind (("C-c h h" . hyperbole))	; defer loading
   )
 
 ;;; globally turn it on
